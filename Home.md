@@ -4,11 +4,11 @@ cMips is a 16 bit IS and highly inspired by Mips. When I designed this I gave my
 
 cMips has 3 types of instruction formats R, I and J in 16 bit.
 
-| Type | 1 | 2 | 3 | 4 | 5  | 6  | 7  | 8  | 9  | 10 | 11 | 12 | 13 | 14 | 15 | 16 |
-|------|---|---|---|---|----|----|----|----|----|----|----|----|----|----|----|----|
-| R    | i | i | i | i | r1 | r1 | r1 | r2 | r2 | r2 | r3 | r3 | r3 | f  | f  | f  |
-| I    | i | i | i | i | r1 | r1 | r1 | r2 | r2 | r2 | #  | #  | #  | #  | #  | #  |
-| J    | i | i | i | i | #  | #  | #  | #  | #  | #  | #  | #  | #  | #  | #  | #  |
+| Type | 15-12 | 11-9 | 8-6 | 5-3 | 2-0 |
+|------|-------|------|-----|-----|-----|
+| R    | op    | r1   | r2  | r3  | f   |
+| I    | op    | r1   | r2  | #   | #   |
+| J    | op    | #    | #   | #   | #   |
 
 i = instruction bit
 r1 = register 1 bit | source reg
