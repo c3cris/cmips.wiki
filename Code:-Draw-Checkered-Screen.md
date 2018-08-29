@@ -48,4 +48,6 @@ Binary:
 1011000000000000
 ```
 
+Screenshot:
+![Checkered](https://raw.githubusercontent.com/c3cris/cmips/master/docs/images/checkered_draw.png)
 
