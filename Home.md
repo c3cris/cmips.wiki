@@ -64,3 +64,16 @@ r3 = register 3 bit | destination in R type
 | I    | BNE     | 14 | 1 | 1 | 1 |   |      |   |   |   |   |    | 64 | -  | -  | -  | -  | -  |
 | I    | Syscall | 15 | 1 | 1 | 1 | 1 |      |   |   |   |   |    |    |    |    |    |    |    |
 * Empty commands are unused opcodes for future implementation.
+
+Registers:
+
+| # | Name  | Type           |
+|---|-------|----------------|
+| 0 | $0    | zero           |
+| 1 | $1    | general        |
+| 2 | $2    | general        |
+| 3 | $3    | general        |
+| 4 | $4    | general        |
+| 5 | $5/v  | general        |
+| 6 | $sp/6   | stack pointer  |
+| 7 | $ra/7   | return address |
