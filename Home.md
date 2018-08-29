@@ -12,9 +12,9 @@ cMips has 3 types of instruction formats R, I and J in 16 bit:
 
 op = op code of the instruction  
 r1 = register 1 bit | source reg  
-r2 = register 2 bit | target reg in I type / source 2 reg in R type
+r2 = register 2 bit | target/source 
 r3 = register 3 bit | destination in R type  
-# = immediate bit 
+\# = immediate bit 
 
 
 | Type | Command |    | 1 | 2 | 3 | 4 | 5    | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 |
